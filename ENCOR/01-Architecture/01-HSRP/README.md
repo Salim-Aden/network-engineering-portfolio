@@ -164,7 +164,7 @@ Et0/0       1    100 P  Standby  192.168.1.2   local      192.168.1.1
 
 R1 successfully pings both the virtual IP (`192.168.1.1`) and the internet simulation address (`8.8.8.8`), confirming the VIP is reachable and the upstream path is working.
 
-![R1-ping-after_hsrp](R1-ping-after_hsrp.png)
+![R1-ping-after_hsrp](R1-ping-afterhsrp.png)
 
 ```
 R1# ping 192.168.1.1
@@ -180,7 +180,7 @@ Success rate is 100 percent (5/5), round-trip min/avg/max = 19/45/88 ms
 
 After configuring IP SLA and object tracking, `show track` confirms Track 1 is monitoring IP SLA 1 reachability and is currently **Up**. HSRP on R1 reflects the tracking linkage.
 
-![R1_hsrp-after-tracking_](R1_hsrp-after-tracking_.png)
+![R1hsrp-after-tracking ](R1hsrp-after-tracking .png)
 
 ---
 
