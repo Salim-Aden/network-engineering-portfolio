@@ -1,0 +1,111 @@
+R1#sh run
+Building configuration...
+
+Current configuration : 3844 bytes
+!
+! Last configuration change at 23:32:53 UTC Wed Apr 8 2026
+!
+version 17.16
+service timestamps debug datetime msec
+service timestamps log datetime msec
+!
+hostname R1
+!
+boot-start-marker
+boot-end-marker
+!
+!
+no aaa new-model
+!
+!
+!
+!
+ip cef
+login on-success log
+no ipv6 cef
+!
+!
+!
+spanning-tree mode rapid-pvst
+!
+!
+        
+class-map match-any DATA
+ match dscp af21  af22  af23 
+class-map match-any BULK
+ match dscp af11  af12  af13 
+class-map match-any VIDEO
+ match dscp af41  af42  af43 
+class-map match-any VOICE
+ match dscp ef 
+!
+policy-map QOS-OUT
+ class VOICE
+  priority 128
+ class VIDEO
+  bandwidth 256
+  random-detect dscp-based
+  random-detect dscp 34 26 36 4
+  random-detect dscp 36 28 38 3
+ class DATA
+  bandwidth 128
+  random-detect dscp-based
+  random-detect dscp 18 24 40 2
+  random-detect dscp 20 22 38 3
+  random-detect dscp 22 20 36 4
+ class BULK
+  bandwidth 64
+ class class-default
+  bandwidth 64
+  shape average 800000   
+policy-map SHAPER
+ class class-default
+  shape average 800000   
+policy-map QOS-UT
+!         
+!
+!
+!
+interface Ethernet0/0
+ ip address 10.0.12.1 255.255.255.252
+ service-policy output QOS-OUT
+!
+interface Ethernet0/1
+ no ip address
+ shutdown
+!
+interface Ethernet0/2
+ no ip address
+ shutdown
+!
+interface Ethernet0/3
+ no ip address
+ shutdown
+!
+ip forward-protocol nd
+ip forward-protocol udp
+!
+!         
+ip http server
+ip http secure-server
+ip ssh bulk-mode 131072
+no logging btrace
+!
+!
+!
+control-plane
+!
+!
+!
+line con 0
+ logging synchronous
+line aux 0
+line vty 0 4
+ login
+ transport input ssh
+!
+!
+!
+!
+end
+R1#
