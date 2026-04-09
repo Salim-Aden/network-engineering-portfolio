@@ -1,6 +1,5 @@
 # QoS — MQC, LLQ, CBWFQ, WRED, and Policing
 
-> **CCNA/ENCOR Lab | Quality of Service | DiffServ | MQC**
 
 ---
 
