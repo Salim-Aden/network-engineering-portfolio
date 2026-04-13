@@ -25,11 +25,9 @@
 | R2 | Ethernet0/0 | 10.0.12.2 | 255.255.255.252 | VRF_RED |
 | R2 | Ethernet0/1 | 10.0.23.1 | 255.255.255.252 | VRF_BLUE |
 | R3 | Ethernet0/0 | 10.0.23.2 | 255.255.255.252 | Global |
-
 ---
 
 ## Objectives
-
 - Configure VRFs on a provider router to create separate routing tables
 - Assign physical interfaces to VRFs
 - Verify complete traffic isolation between VRFs
