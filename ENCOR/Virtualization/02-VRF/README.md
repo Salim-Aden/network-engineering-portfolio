@@ -75,7 +75,7 @@ interface Ethernet0/1
 
 ### IP Interface Brief
 
-![ip-brf](ip-brf.txt)
+![Ip-brief](Ip-brief.txt)
 
 All interfaces are correctly configured and in the up/up state.
 
