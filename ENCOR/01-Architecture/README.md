@@ -1,7 +1,7 @@
 
 # Architecture
 
-This module covers two core architecture topics: first hop redundancy with intelligent failover using HSRP, and traffic prioritization using QoS with MQC and DiffServ. All labs were built and tested hands-on in **Cisco Modeling Labs (CML)**.
+In this domain i covered core architecture topics including first hop redundancy with intelligent failover using HSRP, and traffic prioritization using QoS with MQC and DiffServ. All labs were built and tested hands-on in **Cisco Modeling Labs (CML)**.
 
 ---
 
