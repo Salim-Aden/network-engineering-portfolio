@@ -49,7 +49,7 @@ Rapid PVST+ was enabled on all switches using `spanning-tree mode rapid-pvst`. S
 
 ## EtherChannel — LACP Configuration
 
-![no_etherchannel](no_etherchannel.png)
+![no-etherchannel](no-etherchannel.png)
 
 Before EtherChannel was configured, SW2 and SW3 had two separate physical links. STP blocked one of them as a redundant path, leaving only one active link between the two switches — wasting half the available bandwidth.
 
