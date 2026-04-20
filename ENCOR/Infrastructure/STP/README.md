@@ -48,7 +48,7 @@ SW1 was manually configured as root bridge with priority 0. With sys-id-ext adde
 
 ## Port Roles
 
-![STP-SW2_3](STP-SW2_3.txt)
+![STP-SW2,3](STP-SW2,3.txt)
 
 With SW1 as root, all of SW1's ports are **Designated (FWD)**. SW2 and SW3 each elect a Root Port toward SW1. The redundant link between SW2 and SW3 creates a loop — STP blocks SW2's Et0/1 as the **Alternate** port.
 
