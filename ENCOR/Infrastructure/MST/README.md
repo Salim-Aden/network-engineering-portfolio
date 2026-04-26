@@ -107,14 +107,6 @@ SW1 is confirmed as root for **MST Instance 1**. Priority is **24577** (24576 + 
 
 ---
 
-## Lessons Learned
-
-- **MST solves the per-VLAN STP scalability problem** — classic PVST+ runs one STP instance per VLAN, which means 100 VLANs = 100 STP instances. MST groups VLANs into instances, drastically reducing CPU and memory overhead
-- **Region consistency is non-negotiable** — a single character difference in region name or a mismatched revision number silently places a switch outside the region, changing the entire STP topology
-- **Per-instance root bridges enable traffic load balancing** — by making SW1 root for odd VLANs and SW2 root for even VLANs, both uplinks in the triangle are actively forwarding traffic rather than one being blocked
-- **Instance 0 (IST) always exists** — it carries all VLANs not explicitly mapped to another instance. It also carries MST BPDUs for the entire region
-
----
 
 ## Skills Demonstrated
 
