@@ -142,23 +142,6 @@ After configuring `variance 2` under the EIGRP address family, EIGRP installs ad
 
 ---
 
-## Troubleshooting Notes
-
-- **Neighbours not forming** — most common causes are mismatched AS number, K-values, or authentication. EIGRP named mode and classic mode cannot form adjacency with each other
-- **Routes missing from routing table** — if a network is advertised but not in the routing table, check the feasibility condition. A route must satisfy `RD < FD` to be a feasible successor and eligible for the routing table
-- **Variance not installing additional paths** — variance only works for feasible successors. If a path doesn't meet the feasibility condition, variance alone will not install it. Use `show ip eigrp topology all-links` to see all paths including non-feasible ones
-- **Router-id conflict** — if two routers share the same router-id, EIGRP adjacency issues can occur. Always set router-id explicitly to the loopback address
-
----
-
-## Lessons Learned
-
-- **EIGRP named mode is the modern standard** — it consolidates IPv4 and IPv6 under one process and gives per-interface granularity not available in classic mode. All new deployments should use named mode
-- **EIGRP's DUAL algorithm pre-computes backup paths** — feasible successors are ready before a failure occurs. When the successor goes down, the feasible successor is promoted instantly with no query process needed
-- **Variance enables asymmetric load balancing** — unlike OSPF which only does ECMP, EIGRP with variance can distribute traffic across links with different metrics, proportional to their cost
-- **Sourced pings are essential for loopback reachability testing** — a plain `ping 3.3.3.3` from R1 would source from the exit interface, not the loopback. Using `source 1.1.1.1` confirms the loopback itself is reachable end-to-end
-
----
 
 ## Skills Demonstrated
 
