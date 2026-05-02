@@ -49,7 +49,7 @@
 
 **R-HQ-CORE Interfaces**
 
-![IP Brief R-HQ-CORE](ip-brief_r-hq-core.png)
+![ip-brief-r-hq-core](ip-brief-r-hq-core.png)
 
 **OSPF Neighbours — R-HQ-CORE**
 
