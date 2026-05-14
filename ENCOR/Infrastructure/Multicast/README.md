@@ -14,7 +14,7 @@ markdown
 
 ## Topology
 
-![Lab Topology](topology.png)
+![Topology](topology.png)
 
 
 ---
