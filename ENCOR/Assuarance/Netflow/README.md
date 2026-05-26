@@ -50,7 +50,7 @@ Defines what fields are captured per flow.
 | Match | IPv4 source/destination address, source/destination port, protocol, input interface |
 | Collect | Output interface, IPv4 next-hop, forwarding status |
 
-![Flow Record](flow-record.png)
+![Flow Record](Flow-record.png)
 
 ### Flow Exporter — FLOW-EXPORTER
 
