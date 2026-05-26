@@ -83,7 +83,7 @@ Monitor applied to R2 Ethernet0/0 in the **output** direction — captures all t
 
 **R2 — Interface Summary**
 
-![IP Brief R2](ip-brief-r2.png)
+![IP Brief R2](ip-breif-r2.png)
 
 **Flow Cache**
 
