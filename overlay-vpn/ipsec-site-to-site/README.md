@@ -133,7 +133,7 @@ Tunnel0 is up, line protocol is up
 
 ### Before IPsec — Loopback Reachable (No Encryption)
 
-![ping-before ip sec-r1-to-r3-loopback](ping-before ip sec-r1-to-r3-loopback.png)
+![ping-before ip sec-r1-to-r3-loopback](ping-before-ip-sec-r1-to-r3-loopback.png)
 
 | Test | Source | Destination | Result |
 |------|--------|-------------|--------|

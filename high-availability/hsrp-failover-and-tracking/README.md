@@ -180,7 +180,7 @@ Success rate is 100 percent (5/5), round-trip min/avg/max = 19/45/88 ms
 
 After configuring IP SLA and object tracking, `show track` confirms Track 1 is monitoring IP SLA 1 reachability and is currently **Up**. HSRP on R1 reflects the tracking linkage.
 
-![R1hsrp-after-tracking ](R1hsrp-after-tracking .png)
+![R1hsrp-after-tracking ](R1hsrp-after-tracking.png)
 
 ---
 
