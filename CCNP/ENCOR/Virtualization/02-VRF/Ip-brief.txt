@@ -1,0 +1,28 @@
+====R1====
+
+R1#sh ip int br
+Interface              IP-Address      OK? Method Status                Protocol
+Ethernet0/0            10.0.12.1       YES manual up                    up      
+Ethernet0/1            unassigned      YES TFTP   administratively down down    
+Ethernet0/2            unassigned      YES TFTP   administratively down down    
+Ethernet0/3            unassigned      YES TFTP   administratively down down    
+R1#
+
+===R2===
+R2#sh ip int br
+Interface              IP-Address      OK? Method Status                Protocol
+Ethernet0/0            10.0.12.2       YES manual up                    up      
+Ethernet0/1            10.0.23.1       YES manual administratively down down    
+Ethernet0/2            unassigned      YES TFTP   administratively down down    
+Ethernet0/3            unassigned      YES TFTP   administratively down down    
+R2#
+
+===R3===
+
+R3#sh ip int br
+Interface              IP-Address      OK? Method Status                Protocol
+Ethernet0/0            10.0.23.2       YES manual up                    up      
+Ethernet0/1            unassigned      YES TFTP   administratively down down    
+Ethernet0/2            unassigned      YES TFTP   administratively down down    
+Ethernet0/3            unassigned      YES TFTP   administratively down down    
+R3#
